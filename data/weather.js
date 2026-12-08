@@ -1,10 +1,10 @@
 // Written by scripts/weather.mjs each morning (see .github/workflows/daily-weather.yml). Do not hand-edit.
 window.HUB_WEATHER = {
   "place": "Columbia, MD",
-  "date": "2026-12-07",
-  "high": 62,
-  "low": 36,
-  "code": 65,
-  "rain": 94,
+  "date": "2026-12-08",
+  "high": 50,
+  "low": 32,
+  "code": 3,
+  "rain": 0,
   "source": "Open-Meteo"
 };

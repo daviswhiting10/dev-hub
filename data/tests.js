@@ -8,6 +8,11 @@
 //   href        optional: link the card to a separate page instead (a relative folder like "exams/", or localhost)
 window.HUB_TESTS = {
   suites: [
+    { id: "caf12", title: "CCAR-F practice exams (guide v1.2)",
+      description: "Three 60-question tests updated for the December 2026 exam guide and weighted to the official domain percentages, plus a 19-question bonus set.",
+      pill: "CCAR-F · Guide v1.2", lead: "Scenario-based tests modeled on version 1.2 of the CCAR-F exam guide (December 2026).",
+      banks: [21, 22, 23, 24], questions: 199,
+      files: ["ccarf-v12/q1.js", "ccarf-v12/q2.js", "ccarf-v12/q3.js", "ccarf-v12/q4.js"] },
     { id: "caf", title: "CAF practice exams (CCAR-F)",
       description: "Scenario-based practice for the Claude Certified Architect – Foundations (passed Oct 2026). Keep them for review, with domain accuracy and weak-spot drills.",
       banks: [1, 2, 3, 4, 5, 6, 7, 8], questions: 230 },

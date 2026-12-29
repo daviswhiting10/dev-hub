@@ -11,7 +11,7 @@
     14: "Evaluation, Testing & Optimization", 15: "Governance, Safety & Risk Management",
     16: "Stakeholder Communication & Lifecycle Management", 17: "Developer Productivity & Operational Enablement"
   };
-  var WEIGHT = { 1: 27, 2: 18, 3: 20, 4: 20, 5: 15, 11: 17, 12: 13, 13: 19, 14: 16, 15: 14, 16: 14, 17: 7 };
+  var WEIGHT = { 1: 27, 2: 18, 3: 20, 4: 20, 5: 15, 11: 18, 12: 13, 13: 21, 14: 17, 15: 16, 16: 7, 17: 8 };
   var SCEN = {
     1: { name: "Customer Support Resolution Agent", text: "You are building a customer support resolution agent using the Claude Agent SDK. The agent handles high-ambiguity requests like returns, billing disputes, and account issues. It has access to your backend systems through custom MCP tools (get_customer, lookup_order, process_refund, escalate_to_human). Your target is 80%+ first-contact resolution while knowing when to escalate." },
     2: { name: "Code Generation with Claude Code", text: "You are using Claude Code to accelerate software development. Your team uses it for code generation, refactoring, debugging, and documentation. You need to integrate it into your development workflow with custom slash commands, CLAUDE.md configurations, and understand when to use plan mode vs direct execution." },
@@ -165,7 +165,7 @@
       var count = banks.reduce(function (n, b) { return n + b.questions.length; }, 0) || +su.questions || 0;
       var prog = st.inProgress && ids.indexOf(String(st.inProgress.bank)) >= 0;
       // A suite with `href` is its own page (e.g. the encrypted CCAR-P exams at exams/): link to it, no local progress.
-      if (su.href && /^(https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?\/|[a-z0-9-]+\/$)/i.test(su.href)) {
+      if (su.href && /^(https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?\/|https:\/\/claude\.ai\/artifact\/[A-Za-z0-9]+$|[a-z0-9-]+\/$)/i.test(su.href)) {
         return '<a class="suite" href="' + esc(su.href) + '"><div class="eyebrow">' + esc(su.eyebrow || "External") + '</div><h2 class="tight">' + esc(su.title) + "</h2><p>" + esc(su.description || "") + "</p>" +
           '<div class="suite-prog small">' + esc(su.note || "") + "</div></a>";
       }

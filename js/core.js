@@ -242,10 +242,10 @@
   var current = null;
   Hub.route = function () {
     var h = location.hash.replace(/^#\/?/, ""), parts = h.split("?");
-    var name = parts[0] || "today", params = {};
+    var name = parts[0] || "tests", params = {};
     new URLSearchParams(parts[1] || "").forEach(function (v, k) { params[k] = v; });
     params._nav = 1;
-    if (!Hub.views[name]) name = "today";
+    if (!Hub.views[name]) name = "tests";
     if (current && Hub.views[current].leave) Hub.views[current].leave();
     current = name;
     Hub.$$("#nav a").forEach(function (a) { a.classList.toggle("on", a.dataset.view === name); });
